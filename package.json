@@ -1,0 +1,53 @@
+{
+  "name": "vendor-pulse-analytics",
+  "version": "1.0.0",
+  "description": "Enterprise Vendor Procurement Analytics Platform with Risk Scoring & Compliance Tracking",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon server/index.js",
+    "client": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "db:migrate": "node server/migrations/run.js",
+    "db:seed": "node server/seeds/run.js"
+  },
+  "keywords": [
+    "procurement",
+    "vendor-management",
+    "analytics",
+    "saas",
+    "enterprise"
+  ],
+  "author": "Ashutosh Singh",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "pg": "^8.11.3",
+    "pg-hstore": "^2.3.4",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "express-validator": "^7.0.1",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0",
+    "date-fns": "^3.0.6",
+    "node-cron": "^3.0.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.0.12",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.21.3",
+    "recharts": "^2.10.4",
+    "framer-motion": "^11.0.3",
+    "tailwindcss": "^3.4.1",
+    "autoprefixer": "^10.4.17",
+    "postcss": "^8.4.33",
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.3"
+  }
+}
